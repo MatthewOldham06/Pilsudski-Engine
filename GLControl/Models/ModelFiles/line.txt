@@ -1,0 +1,4 @@
+modelPath:line.dae
+diffuseMapPath:testMap.png
+specularMapPath:testMap.png
+shininess:2

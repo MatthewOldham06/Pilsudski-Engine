@@ -1,0 +1,4 @@
+modelPath:plane.dae
+diffuseMapPath:combatTex.png
+specularMapPath:combatTex.png
+shininess:2

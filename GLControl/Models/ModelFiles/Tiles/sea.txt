@@ -1,0 +1,4 @@
+modelPath:plane.dae
+diffuseMapPath:Tiles/seaTex.png
+specularMapPath:missingSpecular.png
+shininess:2

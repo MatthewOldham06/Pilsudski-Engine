@@ -1,0 +1,4 @@
+modelPath:plane.dae
+diffuseMapPath:unitTex.png
+specularMapPath:unitTex.png
+shininess:2

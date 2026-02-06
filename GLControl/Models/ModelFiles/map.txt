@@ -1,0 +1,4 @@
+modelPath:map.dae
+diffuseMapPath:crimeaTileMap.png
+specularMapPath:missingSpecular.png
+shininess:2

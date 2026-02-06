@@ -1,0 +1,4 @@
+modelPath:plane.dae
+diffuseMapPath:Tiles/cityTex.png
+specularMapPath:missingSpecular.png
+shininess:2

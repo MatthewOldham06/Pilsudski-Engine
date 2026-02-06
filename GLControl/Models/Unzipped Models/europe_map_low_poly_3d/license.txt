@@ -1,0 +1,11 @@
+Model Information:
+* title:	Europe map low poly 3d
+* source:	https://sketchfab.com/3d-models/europe-map-low-poly-3d-07592d43ef044117b7998c72d0774969
+* author:	CreaDX (https://sketchfab.com/CreaDX)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Europe map low poly 3d" (https://sketchfab.com/3d-models/europe-map-low-poly-3d-07592d43ef044117b7998c72d0774969) by CreaDX (https://sketchfab.com/CreaDX) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
